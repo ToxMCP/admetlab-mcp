@@ -1,21 +1,31 @@
+# ADMETlab MCP (ADMETlab 3.0 MCP Server)
+
 [![CI](https://github.com/ToxMCP/admetlab-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/ToxMCP/admetlab-mcp/actions/workflows/ci.yml)
-
-## Architecture
-
-![ADMETlab MCP architecture](./assets/admetlab-mcp-architecture.jpg)
-
 [![DOI](https://img.shields.io/badge/DOI-10.64898%2F2026.02.06.703989-blue)](https://doi.org/10.64898/2026.02.06.703989)
 [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](./LICENSE)
 [![Release](https://img.shields.io/github/v/release/ToxMCP/admetlab-mcp?sort=semver)](https://github.com/ToxMCP/admetlab-mcp/releases)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 
-# ADMETlab MCP (ADMETlab 3.0 MCP Server)
+**ADMETlab MCP connects AI assistants to ADMETlab 3.0 for predictions of absorption, distribution, metabolism, excretion and toxicity.** Standardise structures, inspect them side by side, request predictions for a set of molecules and export results for review.
 
-> Part of **ToxMCP** Suite → https://github.com/ToxMCP/toxmcp
+[ADMETlab 3.0](https://doi.org/10.1093/nar/gkae236) provides the models. This independent connector identifies the source of each result and reports when the prediction service is unavailable.
 
+[Quick start](#quick-start) · [Tool catalog](#tool-catalog) · [ToxMCP suite](https://github.com/ToxMCP/toxmcp)
 
-**Public MCP endpoint for the ADMETlab 3.0 API.**  
-Expose molecule washing, SVG rendering, ADMET prediction, and CSV retrieval to any MCP-aware agent (Codex CLI, Gemini CLI, Claude Code, etc.).
+<details>
+<summary>Illustrative example · Which candidate needs a permeability experiment?</summary>
+
+A project table ranks two compounds by Caco-2 permeability. Compound A has a measured value. Compound B has a higher value from an ADMETlab prediction. Is B the better candidate?
+
+Ask the assistant to check both structures, label each value by its source and flag any differences in units. The table now makes the evidence gap clear. Measure B under the same conditions as A before using the ranking to select a candidate.
+
+</details>
+
+Through [in4R](https://www.in4r.ai/services/toxicology-ai-agents), [Ivo Djidrovski, PhD](https://www.in4r.ai/founder) helps teams keep predictions and experimental results distinct in AI-assisted reviews.
+
+## Architecture
+
+![ADMETlab MCP architecture](./assets/admetlab-mcp-architecture.jpg)
 
 ## SDK2 migration candidate (0.2.0)
 
