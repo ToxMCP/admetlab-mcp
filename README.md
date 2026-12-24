@@ -27,9 +27,13 @@ Through [in4R](https://www.in4r.ai/services/toxicology-ai-agents), [Ivo Djidrovs
 
 ![ADMETlab MCP architecture](./assets/admetlab-mcp-architecture.jpg)
 
-## SDK2 migration candidate (0.2.0)
+## What's new in v0.2.1
 
-The published version remains 0.1.3. This branch adds stable MCP SDK 2.2.0 / protocol 2026-07-28 over the same `/mcp` URL and optional `admetlab-mcp-stdio`. Existing custom legacy handshakes and `tools.list` / `tools.call` aliases remain supported. Python 3.10 remains supported; Uvicorn is updated to meet the SDK's minimum requirement.
+- Require patched certifi and opentelemetry-api versions when installing the package. The four tools and upstream request behavior are unchanged.
+
+## SDK2 migration (v0.2.0)
+
+Version 0.2.0 adds stable MCP SDK 2.2.0 / protocol 2026-07-28 over the same `/mcp` URL and optional `admetlab-mcp-stdio`. Existing custom legacy handshakes and `tools.list` / `tools.call` aliases remain supported. Python 3.10 remains supported; Uvicorn is updated to meet the SDK's minimum requirement.
 
 The four tool contracts, upstream request format, batching, process-wide rate limits, bounded retry cooldown, source labels and explicit prediction-outage results are retained. Set `ADMETLAB_ALLOWED_HOSTS` and `ADMETLAB_ALLOWED_ORIGINS` for modern clients behind a public gateway. See [migration notes](docs/mcp-sdk2-migration.md).
 

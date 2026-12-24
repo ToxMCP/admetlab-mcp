@@ -5,7 +5,23 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased] — 0.2.0 candidate
+## [Unreleased]
+
+## [0.2.1] - 2026-12-24
+
+### Security
+
+- Require certifi 2026.10.19 and opentelemetry-api 1.45.2 or newer in the package metadata, not only in the lock, so wheel installs exclude versions with published advisories.
+- Refresh certifi, opentelemetry-api and Black in the committed locks.
+
+### Changed
+
+- Pin CI actions to verified upstream releases.
+- Introduce the README with a permeability example.
+
+No tool, schema or provider contract changes.
+
+## [0.2.0] - 2026-10-02
 
 - Add stable MCP SDK 2.2.0 and modern 2026-07-28 HTTP dispatch while retaining the released custom legacy handler and aliases.
 - Add optional stdio with both protocol generations and stderr-only logging.

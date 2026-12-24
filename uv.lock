@@ -10,13 +10,15 @@ resolution-markers = [
 
 [[package]]
 name = "admetlab-mcp"
-version = "0.2.0"
+version = "0.2.1"
 source = { editable = "." }
 dependencies = [
     { name = "anyio" },
+    { name = "certifi" },
     { name = "fastapi" },
     { name = "httpx" },
     { name = "mcp" },
+    { name = "opentelemetry-api" },
     { name = "pydantic" },
     { name = "pydantic-settings" },
     { name = "uvicorn", extra = ["standard"] },
@@ -37,11 +39,13 @@ requires-dist = [
     { name = "anyio", specifier = ">=4.14.2,<5.0" },
     { name = "anyio", marker = "extra == 'dev'", specifier = ">=4.14.2,<5" },
     { name = "black", marker = "extra == 'dev'", specifier = ">=26.3.1,<27.0" },
+    { name = "certifi", specifier = ">=2026.10.19" },
     { name = "coverage", extras = ["toml"], marker = "extra == 'dev'", specifier = ">=7.5,<8.0" },
     { name = "fastapi", specifier = ">=0.111,<1.0" },
     { name = "httpx", specifier = ">=0.27,<1.0" },
     { name = "isort", marker = "extra == 'dev'", specifier = ">=5.13,<6.0" },
     { name = "mcp", specifier = "==2.2.0" },
+    { name = "opentelemetry-api", specifier = ">=1.45.2,<2.0" },
     { name = "pydantic", specifier = ">=2.7,<3.0" },
     { name = "pydantic-settings", specifier = ">=2.14.2,<3.0" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=9.0.3,<10.0" },

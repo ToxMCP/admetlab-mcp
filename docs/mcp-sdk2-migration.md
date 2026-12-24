@@ -1,6 +1,6 @@
-# SDK2 migration candidate
+# SDK2 migration
 
-0.2.0 adopts stable Python MCP SDK 2.2.0 and protocol 2026-07-28. The published version remains 0.1.3. Python 3.10 remains supported. Uvicorn's old `<0.31` cap conflicted with SDK2's minimum `0.31.1`; the candidate updates the server dependency and verifies the supported Python matrix.
+0.2.0 adopted stable Python MCP SDK 2.2.0 and protocol 2026-07-28. Python 3.10 remains supported. Uvicorn's old `<0.31` cap conflicted with SDK2's minimum `0.31.1`; the candidate updates the server dependency and verifies the supported Python matrix.
 
 Existing clients keep `/mcp` and the same custom legacy handler, released `2024-11-05` initialization revision, notification responses and `tools.list` / `tools.call` aliases. Only requests claiming a modern protocol through their header or namespaced request metadata enter the SDK2 handler. Modern responses use stateless JSON and private catalog cache hints. The four names, schemas and core annotations are unchanged. The legacy `predict_admet.metadata` batch/rate settings appear under modern `tool._meta["org.toxmcp/toolMetadata"]`.
 
